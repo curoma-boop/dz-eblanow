@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="250" viewBox="0 0 600 250" style="background:#000000;font-family:Arial,sans-serif">
+<rect x="0" y="216" width="600" height="34" fill="#141414"/>
+<text x="20" y="238" fill="#cccccc" font-size="14">A = 1   B = 1   C = 0   -&gt;   F = 0   (X = 4)</text>
+<text x="80" y="55" text-anchor="end" fill="#aaaaaa" font-size="14">A (X&gt;1)</text>
+<text x="97" y="55" text-anchor="end" fill="#ffffff" font-size="15" font-weight="bold">H</text>
+<text x="80" y="125" text-anchor="end" fill="#aaaaaa" font-size="14">B (X&lt;5)</text>
+<text x="97" y="125" text-anchor="end" fill="#ffffff" font-size="15" font-weight="bold">H</text>
+<text x="80" y="185" text-anchor="end" fill="#aaaaaa" font-size="14">C (X&lt;3)</text>
+<text x="97" y="185" text-anchor="end" fill="#ffffff" font-size="15" font-weight="bold">L</text>
+<polyline points="110,50 365,50 365,92 395,92" fill="none" stroke="#00ff00" stroke-width="2.5"/>
+<polyline points="110,120 200,120 200,137 225,137" fill="none" stroke="#00ff00" stroke-width="2.5"/>
+<polyline points="110,180 200,180 200,163 225,163" fill="none" stroke="#707070" stroke-width="2.5"/>
+<path d="M 220,128 Q 232,150 220,172 Q 246,172 262,150 Q 246,128 220,128 Z" fill="none" stroke="#cccccc" stroke-width="2.2"/>
+<circle cx="267" cy="150" r="4" fill="#000000" stroke="#cccccc" stroke-width="2"/>
+<polyline points="271,150 365,150 365,118 395,118" fill="none" stroke="#707070" stroke-width="2.5"/>
+<path d="M 395,83 L 420,83 A 22,22 0 0,1 420,127 L 395,127 Z" fill="none" stroke="#cccccc" stroke-width="2.2"/>
+<polyline points="442,105 510,105" fill="none" stroke="#707070" stroke-width="2.5"/>
+<text x="520" y="110" text-anchor="start" fill="#ffffff" font-size="15" font-weight="bold">L</text>
+<text x="542" y="110" text-anchor="start" fill="#aaaaaa" font-size="14">F</text>
+</svg>
