@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="220" viewBox="0 0 580 220" style="background:#000000;font-family:Arial,sans-serif">
+<rect x="0" y="186" width="580" height="34" fill="#141414"/>
+<text x="20" y="208" fill="#cccccc" font-size="14">x = 0   y = 1   -&gt;   f(x, y, z) = x ∨ y' = 0</text>
+<text x="65" y="75" text-anchor="end" fill="#aaaaaa" font-size="14">x</text>
+<text x="82" y="75" text-anchor="end" fill="#ffffff" font-size="15" font-weight="bold">L</text>
+<text x="65" y="135" text-anchor="end" fill="#aaaaaa" font-size="14">y</text>
+<text x="82" y="135" text-anchor="end" fill="#ffffff" font-size="15" font-weight="bold">H</text>
+<polyline points="95,70 280,70 280,87 320,87" fill="none" stroke="#707070" stroke-width="2.5"/>
+<polyline points="95,130 185,130" fill="none" stroke="#00ff00" stroke-width="2.5"/>
+<polygon points="185,116 185,144 209,130" fill="none" stroke="#cccccc" stroke-width="2.2"/>
+<circle cx="213" cy="130" r="4" fill="#000000" stroke="#cccccc" stroke-width="2"/>
+<polyline points="217,130 280,130 280,113 320,113" fill="none" stroke="#707070" stroke-width="2.5"/>
+<path d="M 315,78 Q 327,100 315,122 Q 341,122 357,100 Q 341,78 315,78 Z" fill="none" stroke="#cccccc" stroke-width="2.2"/>
+<polyline points="357,100 475,100" fill="none" stroke="#707070" stroke-width="2.5"/>
+<text x="485" y="105" text-anchor="start" fill="#ffffff" font-size="15" font-weight="bold">L</text>
+<text x="507" y="105" text-anchor="start" fill="#aaaaaa" font-size="14">f</text>
+</svg>

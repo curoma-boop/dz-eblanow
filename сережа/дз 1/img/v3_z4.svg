@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="200" viewBox="0 0 540 200" style="background:#000000;font-family:Arial,sans-serif">
+<rect x="0" y="166" width="540" height="34" fill="#141414"/>
+<text x="20" y="188" fill="#cccccc" font-size="14">A = 1   -&gt;   F = A = 1</text>
+<text x="65" y="85" text-anchor="end" fill="#aaaaaa" font-size="14">A</text>
+<text x="82" y="85" text-anchor="end" fill="#ffffff" font-size="15" font-weight="bold">H</text>
+<polyline points="95,80 430,80" fill="none" stroke="#00ff00" stroke-width="2.5"/>
+<text x="440" y="85" text-anchor="start" fill="#ffffff" font-size="15" font-weight="bold">H</text>
+<text x="462" y="85" text-anchor="start" fill="#aaaaaa" font-size="14">F</text>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="250" viewBox="0 0 600 250" style="background:#000000;font-family:Arial,sans-serif">
+<rect x="0" y="216" width="600" height="34" fill="#141414"/>
+<text x="20" y="238" fill="#cccccc" font-size="14">F = (A ∧ B) -&gt; C = ¬(A ∧ B) ∨ C</text>
+<text x="65" y="55" text-anchor="end" fill="#aaaaaa" font-size="14">A</text>
+<text x="82" y="55" text-anchor="end" fill="#ffffff" font-size="15" font-weight="bold">H</text>
+<text x="65" y="115" text-anchor="end" fill="#aaaaaa" font-size="14">B</text>
+<text x="82" y="115" text-anchor="end" fill="#ffffff" font-size="15" font-weight="bold">H</text>
+<text x="65" y="185" text-anchor="end" fill="#aaaaaa" font-size="14">C</text>
+<text x="82" y="185" text-anchor="end" fill="#ffffff" font-size="15" font-weight="bold">H</text>
+<polyline points="95,50 190,50 190,67 220,67" fill="none" stroke="#00ff00" stroke-width="2.5"/>
+<polyline points="95,110 190,110 190,93 220,93" fill="none" stroke="#00ff00" stroke-width="2.5"/>
+<path d="M 220,58 L 245,58 A 22,22 0 0,1 245,102 L 220,102 Z" fill="none" stroke="#cccccc" stroke-width="2.2"/>
+<circle cx="272" cy="80" r="4" fill="#000000" stroke="#cccccc" stroke-width="2"/>
+<polyline points="276,80 355,80 355,117 390,117" fill="none" stroke="#707070" stroke-width="2.5"/>
+<polyline points="95,180 355,180 355,143 390,143" fill="none" stroke="#00ff00" stroke-width="2.5"/>
+<path d="M 385,108 Q 397,130 385,152 Q 411,152 427,130 Q 411,108 385,108 Z" fill="none" stroke="#cccccc" stroke-width="2.2"/>
+<polyline points="427,130 510,130" fill="none" stroke="#00ff00" stroke-width="2.5"/>
+<text x="520" y="135" text-anchor="start" fill="#ffffff" font-size="15" font-weight="bold">H</text>
+<text x="542" y="135" text-anchor="start" fill="#aaaaaa" font-size="14">F</text>
+</svg>

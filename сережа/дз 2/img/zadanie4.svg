@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="250" viewBox="0 0 600 250" style="background:#000000;font-family:Arial,sans-serif">
+<rect x="0" y="216" width="600" height="34" fill="#141414"/>
+<text x="20" y="238" fill="#cccccc" font-size="14">x = 1   y = 0   z = 0   -&gt;   f(x, y, z) = x ⊕ y ⊕ z = 1</text>
+<text x="65" y="55" text-anchor="end" fill="#aaaaaa" font-size="14">x</text>
+<text x="82" y="55" text-anchor="end" fill="#ffffff" font-size="15" font-weight="bold">H</text>
+<text x="65" y="120" text-anchor="end" fill="#aaaaaa" font-size="14">y</text>
+<text x="82" y="120" text-anchor="end" fill="#ffffff" font-size="15" font-weight="bold">L</text>
+<text x="65" y="185" text-anchor="end" fill="#aaaaaa" font-size="14">z</text>
+<text x="82" y="185" text-anchor="end" fill="#ffffff" font-size="15" font-weight="bold">L</text>
+<polyline points="95,50 200,50 200,72 240,72" fill="none" stroke="#00ff00" stroke-width="2.5"/>
+<polyline points="95,115 200,115 200,98 240,98" fill="none" stroke="#707070" stroke-width="2.5"/>
+<path d="M 230,63 Q 242,85 230,107" fill="none" stroke="#cccccc" stroke-width="2.2"/>
+<path d="M 237,63 Q 249,85 237,107 Q 263,107 279,85 Q 263,63 237,63 Z" fill="none" stroke="#cccccc" stroke-width="2.2"/>
+<polyline points="279,85 345,85 345,122 385,122" fill="none" stroke="#00ff00" stroke-width="2.5"/>
+<polyline points="95,180 345,180 345,148 385,148" fill="none" stroke="#707070" stroke-width="2.5"/>
+<path d="M 375,113 Q 387,135 375,157" fill="none" stroke="#cccccc" stroke-width="2.2"/>
+<path d="M 382,113 Q 394,135 382,157 Q 408,157 424,135 Q 408,113 382,113 Z" fill="none" stroke="#cccccc" stroke-width="2.2"/>
+<polyline points="424,135 510,135" fill="none" stroke="#00ff00" stroke-width="2.5"/>
+<text x="520" y="140" text-anchor="start" fill="#ffffff" font-size="15" font-weight="bold">H</text>
+<text x="542" y="140" text-anchor="start" fill="#aaaaaa" font-size="14">f</text>
+</svg>

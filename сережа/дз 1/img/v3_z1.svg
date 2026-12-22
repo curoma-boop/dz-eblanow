@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="250" viewBox="0 0 600 250" style="background:#000000;font-family:Arial,sans-serif">
+<rect x="0" y="216" width="600" height="34" fill="#141414"/>
+<text x="20" y="238" fill="#cccccc" font-size="14">A = 0   B = 0   C = 0   -&gt;   F = 1   (X = 3)</text>
+<text x="80" y="55" text-anchor="end" fill="#aaaaaa" font-size="14">A (X&gt;3)</text>
+<text x="97" y="55" text-anchor="end" fill="#ffffff" font-size="15" font-weight="bold">L</text>
+<text x="80" y="120" text-anchor="end" fill="#aaaaaa" font-size="14">B (X&lt;3)</text>
+<text x="97" y="120" text-anchor="end" fill="#ffffff" font-size="15" font-weight="bold">L</text>
+<text x="80" y="190" text-anchor="end" fill="#aaaaaa" font-size="14">C (X&lt;1)</text>
+<text x="97" y="190" text-anchor="end" fill="#ffffff" font-size="15" font-weight="bold">L</text>
+<polyline points="110,50 180,50" fill="none" stroke="#707070" stroke-width="2.5"/>
+<polygon points="180,36 180,64 204,50" fill="none" stroke="#cccccc" stroke-width="2.2"/>
+<circle cx="208" cy="50" r="4" fill="#000000" stroke="#cccccc" stroke-width="2"/>
+<polyline points="212,50 250,50 250,72 285,72" fill="none" stroke="#00ff00" stroke-width="2.5"/>
+<polyline points="110,115 250,115 250,98 285,98" fill="none" stroke="#707070" stroke-width="2.5"/>
+<path d="M 280,63 Q 292,85 280,107 Q 306,107 322,85 Q 306,63 280,63 Z" fill="none" stroke="#cccccc" stroke-width="2.2"/>
+<polyline points="322,85 365,85 365,125 395,125" fill="none" stroke="#00ff00" stroke-width="2.5"/>
+<polyline points="110,185 365,185 365,150 395,150" fill="none" stroke="#707070" stroke-width="2.5"/>
+<path d="M 390,115 Q 402,137 390,159 Q 416,159 432,137 Q 416,115 390,115 Z" fill="none" stroke="#cccccc" stroke-width="2.2"/>
+<polyline points="432,137 510,137" fill="none" stroke="#00ff00" stroke-width="2.5"/>
+<text x="520" y="142" text-anchor="start" fill="#ffffff" font-size="15" font-weight="bold">H</text>
+<text x="542" y="142" text-anchor="start" fill="#aaaaaa" font-size="14">F</text>
+</svg>

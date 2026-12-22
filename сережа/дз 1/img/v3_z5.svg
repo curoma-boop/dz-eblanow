@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="220" viewBox="0 0 540 220" style="background:#000000;font-family:Arial,sans-serif">
+<rect x="0" y="186" width="540" height="34" fill="#141414"/>
+<text x="20" y="208" fill="#cccccc" font-size="14">X = 0   Y = 0   -&gt;   F = X ∨ Y = 0</text>
+<text x="65" y="75" text-anchor="end" fill="#aaaaaa" font-size="14">X</text>
+<text x="82" y="75" text-anchor="end" fill="#ffffff" font-size="15" font-weight="bold">L</text>
+<text x="65" y="135" text-anchor="end" fill="#aaaaaa" font-size="14">Y</text>
+<text x="82" y="135" text-anchor="end" fill="#ffffff" font-size="15" font-weight="bold">L</text>
+<polyline points="95,70 220,70 220,87 260,87" fill="none" stroke="#707070" stroke-width="2.5"/>
+<polyline points="95,130 220,130 220,113 260,113" fill="none" stroke="#707070" stroke-width="2.5"/>
+<path d="M 255,78 Q 267,100 255,122 Q 281,122 297,100 Q 281,78 255,78 Z" fill="none" stroke="#cccccc" stroke-width="2.2"/>
+<polyline points="297,100 430,100" fill="none" stroke="#707070" stroke-width="2.5"/>
+<text x="440" y="105" text-anchor="start" fill="#ffffff" font-size="15" font-weight="bold">L</text>
+<text x="462" y="105" text-anchor="start" fill="#aaaaaa" font-size="14">F</text>
+</svg>
